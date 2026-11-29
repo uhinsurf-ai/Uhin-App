@@ -1,6 +1,6 @@
 # Uhin — App Android
 
-Previsión de olas para deportes acuáticos en Sopela, Bakio, Mundaka y Punta Galea. Widgets con la previsión del día, mejor hora, viento y mareas.
+Previsión de olas y el tiempo para deportes acuáticos. Widgets con la previsión del día, mejor hora, viento y mareas.
 
 Web: https://uhin.netlify.app
 
