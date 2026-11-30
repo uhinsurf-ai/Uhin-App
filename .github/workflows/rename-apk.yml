@@ -1,0 +1,21 @@
+name: Rename APK to uhin.apk
+
+on:
+  push:
+    paths:
+      - '.github/workflows/rename-apk.yml'
+
+jobs:
+  rename-apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rename APK
+        run: |
+          if [ -f surf-sopelana-3.18.18.apk ]; then
+            git mv -f surf-sopelana-3.18.18.apk uhin.apk
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Rename surf-sopelana-3.18.18.apk to uhin.apk"
+            git push
+          fi
