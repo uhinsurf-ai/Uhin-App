@@ -1,5 +1,8 @@
 name: Rename APK to uhin.apk
 
+permissions:
+  contents: write
+
 on:
   push:
     paths:
