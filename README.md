@@ -12,4 +12,4 @@ Web: https://uhin.netlify.app
 
 ## Versión actual
 
-**3.18.29** — los widgets de cada playa abren la previsión de su playa al tocarlos.
+**3.18.30** — los widgets de cada playa abren la previsión de su playa al tocarlos.
