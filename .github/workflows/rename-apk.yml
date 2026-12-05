@@ -1,0 +1,20 @@
+name: Rename APK
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  rename:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rename uploaded APK to uhin.apk
+        run: |
+          APK=$(ls -t *.apk | grep -v '^uhin\.apk$' | head -1)
+          echo "Renaming $APK to uhin.apk"
+          mv "$APK" uhin.apk
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Update uhin.apk to 3.18.30" || echo "nothing to commit"
+          git push
